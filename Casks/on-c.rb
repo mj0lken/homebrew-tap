@@ -1,6 +1,6 @@
 cask "on-c" do
-  version "1.3.0"
-  sha256 "3c3463f59620a4b474547667e5169ea797d3ee9d0f0830ddc267b5e1a50ece95"
+  version "1.3.1"
+  sha256 "81cfef065f2ac759a6836d187214afde2355b12c7e511a73a1d7d2644ff68910"
 
   url "https://github.com/mj0lken/on-c/releases/download/v#{version}/on-c-#{version}-arm64.zip"
   name "on/c"
